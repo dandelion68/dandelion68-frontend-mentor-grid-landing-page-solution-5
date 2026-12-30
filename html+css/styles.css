@@ -1,0 +1,83 @@
+body{
+    margin: 0;
+    display: inline;
+}
+
+body{
+    background-color: hsl(228, 99%, 58%);
+}
+
+
+.box{
+    border: 0.0000000000000000000000000000000000000000000001rem, solid, white;
+}
+
+@font-face {
+    font-family: font;
+    src: url(../assets/fonts/inter/inter-variable.ttf);
+}
+
+h1{
+    color: white;
+    font-family: font;
+    font-size: 30px;
+    padding: 10px;
+}
+
+p{
+    font-family: font;
+    font-size: 17px;
+    padding: 10px;
+}
+
+footer{
+    padding: 30px;
+}
+
+h2{
+    position: relative;
+    left: 80%;
+    top: 10%;
+}
+
+h3{
+  font-size: 1em;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 3%;
+}
+
+.container{
+    color: white;
+    max-width: 98%;
+    display: grid;
+    margin: 0 auto;
+    font-family: font;
+    font-size: 14px;
+}
+
+@media(min-width: 700px){
+    .container{
+        max-width: 50%;
+        margin-right: 10%;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        grid-template: 1fr 1fr / 1fr 1fr;
+    }
+    .flex{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .content{
+        display: flex;
+        flex-direction: column;
+    }
+    h1{
+        margin: 50px auto;
+    }
+    .box{
+        padding-right: 50px;
+        padding-left: 50px;
+    }
+}
